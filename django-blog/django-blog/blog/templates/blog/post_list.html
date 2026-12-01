@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Strawberry Beauty Salon</title>
+</head>
+
+<body>
+    <h1>🍓 Strawberry Beauty Salon</h1>
+    <p>Welcome to my beauty salon blog!</p>
+
+    {% for post in posts %}
+    <div>
+        <h2>{{ post.title }}</h2>
+        <p>{{ post.published_date }}</p>
+        <p>{{ post.text }}</p>
+    </div>
+    {% endfor %}
+</body>
+
+</html>
